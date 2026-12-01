@@ -12,7 +12,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "music-metadata": "^12.3.2"
+    "music-metadata": "^13.0.2"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
